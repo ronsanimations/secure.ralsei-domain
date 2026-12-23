@@ -1,0 +1,12 @@
+services:
+  coredns:
+    image: coredns/coredns:latest
+    container_name: secure-ralsei-dns
+    restart: unless-stopped
+    ports:
+      - "53:53/udp"
+      - "53:53/tcp"
+    volumes:
+      - ./Corefile:/etc/coredns/Corefile:ro
+      - ./db.secure.ralsei:/etc/coredns/db.secure.ralsei:ro
+    command: -conf /etc/coredns/Corefile
