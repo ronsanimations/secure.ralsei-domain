@@ -1,0 +1,12 @@
+$ORIGIN secure.ralsei.
+$TTL 3600
+@   IN  SOA ns1.secure.ralsei. admin.secure.ralsei. (
+        2026122301 ; serial
+        3600       ; refresh
+        1800       ; retry
+        604800     ; expire
+        86400 )    ; minimum
+
+@   IN  NS  ns1.secure.ralsei.
+@   IN  A   92.118.206.4:30157
+www IN  A   92.118.206.4:30157
